@@ -44,6 +44,17 @@ I'm interested in designing, building and operating infrastructure, including se
       <br><br><code>TypeScript</code> <code>Docker</code> <code>Nginx</code> <code>ELK</code>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/pavel-zin/badass"><img src="img/badass.png" width="100%" alt="GNS3 topology with one spine router, three leaf routers and three hosts"></a>
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/pavel-zin/badass">BADASS</a></b>: data center network with BGP EVPN
+      <br><br>Group project. The name stands for <i>BGP At Doors of Autonomous Systems is Simple</i>.
+      <br><br>Networks built in GNS3 from Docker containers. A VXLAN tunnel joins two hosts, in static and multicast modes. In a small data center, OSPF connects one spine and three leaves, and BGP EVPN shares MAC addresses between the leaves.
+      <br><br><code>GNS3</code> <code>BGP EVPN</code> <code>VXLAN</code> <code>OSPF</code> <code>FRRouting</code> <code>Vagrant</code>
+    </td>
+  </tr>
 </table>
 
 ## Systems programming in C and C++
